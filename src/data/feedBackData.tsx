@@ -237,7 +237,7 @@ export const feedbackData = [{
     email: "sharanvikash1412@gmail.com",
     name: "Vikash Sharan",
     degree: "MBA",
-    designation: "Job seeker",
+    designation: "Job Seeker",
     course: "Advanced Excel, Power BI, MySQL",
     rating: 5,
     review:
@@ -263,7 +263,7 @@ export const feedbackData = [{
   email: "deepakrameshdeepak@gmail.com",
   name: "Deepak R",
   degree: "BE",
-  designation: "Data Analyst",
+  designation: "Job Seeker",
   course: "Data Analytics",
   rating: 5,
   review:
