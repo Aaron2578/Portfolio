@@ -257,4 +257,17 @@ export const feedbackData = [{
       "The Advanced Excel training was very informative and useful. The trainer explained the concepts clearly with practical examples and hands-on exercises, making it easy to understand and apply in day-to-day work. The session enhanced my knowledge of advanced Excel functions, PivotTables, data analysis, and reporting techniques. Overall, it was an excellent learning experience. Thank you to the trainer for the valuable guidance and support.",
     useForDashboard: true,
   },
+{
+  id: 21,
+  timestamp: "2026-12-15T22:19:48",
+  email: "deepakrameshdeepak@gmail.com",
+  name: "Deepak R",
+  degree: "BE",
+  designation: "Data Analyst",
+  course: "Data Analytics",
+  rating: 5,
+  review:
+    "A big thank you to Aaron Sir! He is a very talented and knowledgeable trainer with excellent teaching skills. He explains every concept in a simple, clear, and friendly way, making learning easy and enjoyable. I learned many things through his training. He is always friendly, approachable, and ready to clarify doubts. His practical knowledge, patience, and supportive teaching style make him one of the best trainers I have ever seen. I truly appreciate his guidance and support throughout the learning journey.",
+  useForDashboard: true,
+},
 ];
