@@ -12,8 +12,9 @@ import averageRatingImg from "../assets/average_rating.png";
 import orientationImg from "../assets/orientation.png";
 import technicalInterviewImg from "../assets/technical_interview.png";
 import totSessionImg from "../assets/tot_session.png";
+import internshipBatchImg from "../assets/internship_batch.jpg";
 
-type ModalType = "students" | "rating" | "orientation" | "interview" | "tot" | null;
+type ModalType = "students" | "rating" | "orientation" | "interview" | "tot" | "internship" | null;
 
 function Card() {
   const [activeModal, setActiveModal] = useState<ModalType>(null);
@@ -58,6 +59,7 @@ function Card() {
   const orientationConducted = 1;
   const technicalInterview = 1;
   const totSessions = 3;
+  const internshipBatch = 1;
 
   const modalData = {
     students: {
@@ -139,6 +141,22 @@ function Card() {
         { icon: Calendar, label: "Session Format", value: "Hands-on financial modeling workshops, interactive AI prompt design, and real-time spreadsheet automation labs." },
         { icon: Award, label: "Key Outcome", value: "Empowered trainers to instruct students on building automated financial forecasting models and AI-driven valuation templates." }
       ]
+    },
+    internship: {
+      title: "Web Development Internship Batch",
+      subtitle: "Completed Industry-Ready Web Development Cohort",
+      image: internshipBatchImg,
+      metricValue: `${internshipBatch} Batch`,
+      metricLabel: "Completed Web Development Cohort",
+      tagText: "Web Development",
+      borderClass: "border-cyan-500/20 text-cyan-400 bg-cyan-500/10",
+      iconColor: "text-cyan-400",
+      bullets: [
+        { icon: Users, label: "Cohort Overview", value: "Successfully led and completed 1 dedicated Web Development internship batch with hands-on project mentorship." },
+        { icon: BookOpen, label: "Core Web Technologies", value: "Trained interns on HTML, CSS, JavaScript, React, responsive UI design, Git workflows, and REST API integration." },
+        { icon: Calendar, label: "Mentorship Format", value: "Conducted live coding walkthroughs, regular code reviews, sprint check-ins, and real-time debugging support." },
+        { icon: Award, label: "Key Outcome", value: "Interns successfully completed their Web Development internship by building and deploying functional web applications." }
+      ]
     }
   };
 
@@ -159,7 +177,7 @@ function Card() {
           }
         }}
       >
-        <div className="grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 px-0">
+        <div className="grid gap-5 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-6 px-0">
 
           {/* Students Mentored */}
           <motion.div
@@ -251,6 +269,24 @@ function Card() {
                 />
               </p>
               <h2 className="text-md font-semibold pt-2 text-slate-300">👥 TOT Sessions</h2>
+            </SpotlightCard>
+          </motion.div>
+
+          {/* Internship Batch */}
+          <motion.div
+            variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}
+            className="cursor-pointer"
+            onClick={() => setActiveModal("internship")}
+          >
+            <SpotlightCard className="bg-slate-900 border border-white/10 text-white px-3 py-6 rounded-2xl shadow-md text-center hover:shadow-lg hover:border-white/20 transition-all duration-300 transform hover:-translate-y-1 h-full" spotlightColor="rgba(255, 255, 255, 0.08)">
+              <p className="text-4xl font-bold text-cyan-400">
+                <CountUp
+                  to={internshipBatch}
+                  duration={1.8}
+                  start={isContainerInView}
+                />
+              </p>
+              <h2 className="text-md font-semibold pt-2 text-slate-300">💼 Internship Batch</h2>
             </SpotlightCard>
           </motion.div>
 
