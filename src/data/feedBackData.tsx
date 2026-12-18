@@ -287,7 +287,7 @@ export const feedbackData = [{
   id: 23,
   timestamp: "2026-12-18T20:40:25",
   email: "reshma.292113@gmail.com",
-  name: "RESHMA RS",
+  name: "Reshma R.S",
   degree: "BE",
   designation: "Student",
   course: "Web Development",
