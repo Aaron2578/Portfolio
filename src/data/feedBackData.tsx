@@ -280,7 +280,7 @@ export const feedbackData = [{
   course: "Web Development",
   rating: 5,
   review:
-    "My trainer was very friendly, supportive, and knowledgeable. The concepts were explained clearly with practical examples, making it easy to understand. The trainer encouraged us to learn new skills, improve our technical knowledge, and gain practical experience. Overall, it was a very good learning experience. Thank you for your guidance and support!",
+    "My trainer Aaron sir explains web development concepts in a very clear and understandable way. The teaching style is friendly, interactive, and beginner-friendly. They explain each topic step by step with practical examples, which makes learning HTML, CSS, and JavaScript easier and more interesting. They are patient in clearing our doubts and always encourage us to improve our skills. Overall, it was a great learning experience. Thank you for your guidance and support!",
   useForDashboard: true,
 },
 {
@@ -292,7 +292,7 @@ export const feedbackData = [{
   designation: "College Student",
   course: "Web Development",
   rating: 5,
-  review: "Understandable teaching",
+  review: "The web development internship was a wonderful and valuable learning experience that helped me improve my technical skills and gain practical knowledge. The Aaron sir were very supportive, and the sessions were informative, interactive, and useful for my future career.",
   useForDashboard: true,
 },
 {
@@ -304,7 +304,7 @@ export const feedbackData = [{
   designation: "College Student",
   course: "Web Development",
   rating: 5,
-  review: "Good teaching and my trainer was so friendly",
+  review: "The teaching provided by Trainer Aaron was very good and easy to understand. He explained every topic clearly and provided practical knowledge with excellent guidance. Good teaching and my trainer were so friendly. Overall, it was a very useful and valuable learning experience.",
   useForDashboard: true,
 },
 ];
