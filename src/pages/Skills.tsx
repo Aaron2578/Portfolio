@@ -47,6 +47,7 @@ import {
   SiOpenai,
   SiGoogle,
   SiAnthropic,
+  SiSap,
 } from "react-icons/si"; // SimpleIcons
 import { DiPhp, DiMysql } from "react-icons/di";
 import { MdInsertChart } from "react-icons/md"; // Material Design Icons
@@ -155,6 +156,10 @@ function Skills() {
     { name: "Technical Training", icon: <Users size={24} className="text-purple-400" /> },
     { name: "Mentoring", icon: <UserCheck size={24} className="text-green-400" /> },
     { name: "Problem Solving", icon: <Activity size={24} className="text-rose-400" /> },
+  ];
+
+  const erpSkills = [
+    { name: "SAP ABAP", icon: <SiSap size={30} color="#0FAAFF" /> },
   ];
 
   const containerVariants = {
@@ -320,6 +325,14 @@ function Skills() {
                 <div className="flex flex-wrap gap-3">{renderSkills(professionalSkills)}</div>
               </div>
             </div>
+          </motion.div>
+
+          {/* Enterprise & ERP (SAP) */}
+          <motion.div className="bg-slate-900/20 border border-sky-500/20 hover:border-sky-500/40 rounded-3xl p-6 backdrop-blur-md shadow-xl flex flex-col gap-4 md:col-span-2 transition-colors duration-300">
+            <h3 className="text-xl font-bold border-l-4 border-sky-500 pl-3 text-white montserrat uppercase tracking-wider text-[15px]">
+              Enterprise & ERP
+            </h3>
+            <div className="flex flex-wrap gap-3">{renderSkills(erpSkills)}</div>
           </motion.div>
         </motion.div>
       </div>
