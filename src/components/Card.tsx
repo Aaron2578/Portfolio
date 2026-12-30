@@ -58,7 +58,7 @@ function Card() {
 
   const orientationConducted = 1;
   const technicalInterview = 1;
-  const totSessions = 3;
+  const totSessions = 4;
   const internshipBatch = 1;
 
   const modalData = {
